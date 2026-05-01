@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقهى الأناقة</title>
+    <style>
+        /* التنسيقات مدمجة هنا */
+        body { font-family: sans-serif; margin: 0; background-color: #fdfaf5; text-align: center; }
+        header { background: #4e342e; color: white; padding: 20px; }
+        .hero { padding: 50px; background: #8d6e63; color: white; }
+        .menu-container { display: flex; justify-content: center; gap: 20px; padding: 40px; flex-wrap: wrap; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 150px; }
+        button { background: #4e342e; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>مقهى الأناقة</h1>
+    </header>
+
+    <section class="hero">
+        <h2>أهلاً بك في مقهاك المفضل</h2>
+        <p>نقدم أجود أنواع القهوة المختصة</p>
+    </section>
+
+    <section>
+        <div class="menu-container">
+            <div class="card"><h3>لاتيه</h3><p>١٥ ريال</p></div>
+            <div class="card"><h3>كابتشينو</h3><p>١٨ ريال</p></div>
+            <div class="card"><h3>V60</h3><p>٢٢ ريال</p></div>
+        </div>
+        <button onclick="alert('طلبك قيد التنفيذ!')">اطلب الآن</button>
+    </section>
+
+</body>
+</html>
